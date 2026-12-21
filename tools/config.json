@@ -1,0 +1,33 @@
+{
+ "n": 3674,
+ "name": "Railways & Stations Field Practice Coach",
+ "function": "plans a gentle field-practice routine for rail journeys: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#a78bfa",
+ "layout": "split",
+ "port": 36740,
+ "defaults": [
+  3.0,
+  35.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  1.75,
+  24.0,
+  26.25,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 110 L54 12 M78 110 L66 12 M30 92 H90 M36 62 H84 M42 34 H78\" stroke=\"#a78bfa\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
